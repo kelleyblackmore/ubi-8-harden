@@ -7,9 +7,7 @@ on:
   pull_request:
     branches:
       - '**'  # Run on PRs to any branch
-  schedule:
-    # Run daily at 2 AM UTC for regular security checks
-    - cron: '0 2 * * *'
+
   workflow_dispatch:
 
 env:

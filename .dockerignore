@@ -15,3 +15,5 @@ LICENSE
 
 # Build artifacts
 *.log
+
+results/
